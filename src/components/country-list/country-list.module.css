@@ -1,3 +1,18 @@
 .countryList {
   padding: 16px;
+  height: calc(100vh - 220px);
+  overflow: auto;
+}
+
+.virtualList {
+  position: relative;
+  width: 100%;
+}
+
+.virtualRow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
 }

@@ -1,3 +1,5 @@
+import { memo, useCallback } from 'react';
+
 import styles from './column-modal.module.css';
 
 type ColumnModalProps = {
@@ -8,13 +10,20 @@ type ColumnModalProps = {
   onClose: () => void;
 };
 
-export const ColumnModal = ({
+export const ColumnModal = memo(function ColumnModal({
   isOpen,
   availableColumns,
   selectedColumns,
   onToggle,
   onClose,
-}: ColumnModalProps) => {
+}: ColumnModalProps) {
+  const handleCheckboxChange = useCallback(
+    (event: React.ChangeEvent<HTMLInputElement>) => {
+      onToggle(event.currentTarget.name);
+    },
+    [onToggle]
+  );
+
   if (!isOpen) {
     return null;
   }
@@ -29,8 +38,9 @@ export const ColumnModal = ({
               <label>
                 <input
                   type="checkbox"
+                  name={column}
                   checked={selectedColumns.includes(column)}
-                  onChange={() => onToggle(column)}
+                  onChange={handleCheckboxChange}
                   className={styles.checkbox}
                 />
                 {column}
@@ -46,4 +56,4 @@ export const ColumnModal = ({
       </div>
     </div>
   );
-};
+});
