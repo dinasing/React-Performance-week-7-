@@ -32,34 +32,34 @@
 
 ### Interaction A: Sort countries
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
-- **Screenshot**: ![screenshot](image.png)
+- **Commit duration**: 0.05 s
+- **Render duration**: 50.2 ms
+- **Screenshot**: ![screenshot](./screenshots/optimized/InteractionA.png)
 
 ### Interaction B: Search countries
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
-- **Screenshot**: ![screenshot](image.png)
+- **Commit duration**: 0.05 s
+- **Render duration**: 43.4 ms
+- **Screenshot**: ![screenshot](./screenshots/optimized/InteractionB.png)
 
 ### Interaction C: Change year
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
-- **Screenshot**: ![screenshot](image.png)
+- **Commit duration**: 0.07 s
+- **Render duration**: 68.5 ms
+- **Screenshot**: ![screenshot](./screenshots/optimized/InteractionC.png)
 
 ### Interaction D: Toggle column
 
-- **Commit duration**: \_\_\_ s
-- **Render duration**: \_\_\_ ms
-- **Screenshot**: ![screenshot](image.png)
+- **Commit duration**: 0.01 s
+- **Render duration**: 12.4 ms
+- **Screenshot**: ![screenshot](./screenshots/optimized/InteractionD.png)
 
 ## Summary of Improvements
 
 | Interaction      | Baseline (ms) | Optimized (ms) | Improvement |
 | ---------------- | ------------- | -------------- | ----------- |
-| Sort countries   | 294           | \_\_\_         | \_\_\_%     |
-| Search countries | 116           | \_\_\_         | \_\_\_%     |
-| Change year      | 270           | \_\_\_         | \_\_\_%     |
-| Toggle column    | 273           | \_\_\_         | \_\_\_%     |
-| **Average**      | **238**       | **\_\_\_**     | **\_\_\_%** |
+| Sort countries   | 294           | 50             | 83%         |
+| Search countries | 116           | 43             | 63%         |
+| Change year      | 270           | 69             | 75%         |
+| Toggle column    | 273           | 12             | 96%         |
+| **Average**      | **238**       | **44**         | **82%**     |
